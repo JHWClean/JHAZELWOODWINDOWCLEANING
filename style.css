@@ -582,3 +582,20 @@ textarea:focus {
 .about-box p + p {
   margin-top: 14px;
 }
+.payment-box {
+  max-width: 780px;
+}
+
+.payment-box p + p {
+  margin-top: 12px;
+}
+
+.payment-actions {
+  margin-top: 24px;
+}
+
+@media (max-width: 540px) {
+  .payment-actions .btn {
+    width: 100%;
+  }
+}
