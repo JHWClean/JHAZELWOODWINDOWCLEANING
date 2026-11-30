@@ -575,3 +575,10 @@ textarea:focus {
     align-items: flex-start;
   }
 }
+.about-box {
+  max-width: 780px;
+}
+
+.about-box p + p {
+  margin-top: 14px;
+}
