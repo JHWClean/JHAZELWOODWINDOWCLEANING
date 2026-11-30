@@ -648,3 +648,18 @@ textarea:focus {
   color: var(--muted);
   font-size: 0.95rem;
 }
+.about-box h2 {
+  margin: 32px 0 10px;
+  font-size: 1.25rem;
+  color: var(--navy);
+}
+
+.about-box p {
+  margin: 0 0 14px;
+  color: var(--muted);
+}
+
+.about-box a {
+  color: var(--cyan-hover);
+  font-weight: 600;
+}
