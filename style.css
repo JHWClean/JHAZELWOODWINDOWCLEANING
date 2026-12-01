@@ -708,7 +708,8 @@ CSS
   object-fit: cover;
 }
 .round-showcase {
-  margin: 32px 0 0;
+  max-width: 680px;
+  margin: 40px auto 0;
   background: var(--surface);
   border: 1px solid var(--border);
   border-radius: var(--radius);
@@ -719,8 +720,9 @@ CSS
 .round-showcase img {
   display: block;
   width: 100%;
-  max-height: 460px;
+  height: 300px;
   object-fit: cover;
+  object-position: center 65%;
 }
 
 .round-showcase figcaption {
@@ -728,6 +730,7 @@ CSS
   font-size: 0.9rem;
   font-weight: 600;
   color: var(--muted);
+  text-align: center;
 }
 /* Local Area Coverage Strip */
 .coverage-strip {
