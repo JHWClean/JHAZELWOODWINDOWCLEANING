@@ -675,3 +675,19 @@ textarea:focus {
     align-items: flex-start;
   }
 }
+CSS
+.price-tag {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--cyan-hover);
+  background: var(--cyan-soft);
+  padding: 4px 10px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.price-tag-muted {
+  color: var(--muted);
+  background: var(--surface-alt);
+}
