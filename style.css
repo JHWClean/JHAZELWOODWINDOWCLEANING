@@ -592,14 +592,14 @@ textarea:focus {
     padding: 44px 0 52px;
   }
 
-  .hero-grid,
+.hero-grid,
+  .about-grid,
   .cards-grid,
   .steps-grid,
   .form-row {
     grid-template-columns: 1fr;
     gap: 20px;
   }
-
   .section {
     padding: 52px 0;
   }
